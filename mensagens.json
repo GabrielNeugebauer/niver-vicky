@@ -1,0 +1,27 @@
+{
+  "aniversariante": "Vitória",
+  "livros": [
+    {
+      "titulo": "Errata",
+      "subtitulo": "nota do autor",
+      "cor": "#8c2f45",
+      "texto": "Oooi, Vicky!\n\nAchou mesmo que aquele era o textinho de verdade?\n\nA melhor escritora do Brasil não merece um textinho... merece uma estante inteira! XD",
+      "assinatura": "com carinho, Neugebauer"
+    },
+    {
+      "titulo": "Lembranças",
+      "subtitulo": "desde 2025",
+      "cor": "#2f5d50",
+      "foto": "foto.jpg",
+      "texto": "Lembra quando a gente se conheceu, na FECIVALE de 2025?\n\nMuita coisa aconteceu desde lá! Você virou monitora, publicou o teu livro, eu virei acadêmico, você encarou os vestibulares, e nós...\n\nAh é... eu estraguei tudo, né?",
+      "assinatura": "com carinho, Neugebauer"
+    },
+    {
+      "titulo": "Futuro",
+      "subtitulo": "continua...",
+      "cor": "#2e4572",
+      "texto": "Mesmo que em alguns momentos eu tenha errado, queria te dizer que a tua companhia é muito importante pra mim, e que eu adoro dividir os meus momentos contigo.\n\nTe agradeço demais pela tua amizade.\n\nConta comigo sempre!\n\nFeliz aniversário, Vicky!",
+      "assinatura": "com carinho, Neugebauer"
+    }
+  ]
+}
